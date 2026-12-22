@@ -1,0 +1,9 @@
+step,issue,rows_affected,rows_after,fix
+0,Raw rows loaded,340249,340249,-
+1,"Timestamps stamped in UTC (ISO ""T...Z"", legacy_pos) -> +05:30",102224,340249,Parsed and shifted +330 min to IST; app rows already IST
+2,"City spelling variants (13 raw spellings, 4 true cities)",102359,340249,City taken from stores.csv via store_id (store is the source of truth)
+3,Duplicate order rows (same order_id),3702,336547,Kept one row per order_id (prefer app row)
+4,"Test orders (is_test, customer C_TEST_QA, gmv=1, ids T...)",900,335647,Removed
+5,"Refund rows stored as negative-GMV rows (status REFUNDED, id ends -R)",10005,325642,"Moved to refunds table, linked to original order_id; not counted as orders"
+6,CANCELLED orders,8661,316981,Excluded (analysis on delivered orders only)
+7,Final clean delivered orders,316981,316981,orders_final
