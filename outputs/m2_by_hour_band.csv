@@ -1,0 +1,4 @@
+hour_band,orders,gmv_per_order,discount,net_revenue,rider_cost,packaging_cost,night_store_cost,contribution,var_margin_before_store
+Day 06-22,129727,575.28,11.73,138.98,34.0,7.0,0.0,97.98,97.98
+Late 22-24,14656,575.48,11.74,139.02,42.0,7.0,0.0,90.02,90.02
+Night 00-04,29343,475.08,10.84,113.71,58.0,7.0,70.23,-21.52,48.71
