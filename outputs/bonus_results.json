@@ -1,0 +1,172 @@
+{
+ "ontime": {
+  "promise_night": 15,
+  "promise_day": 10,
+  "avg_delivery_min_night": 12.51439866407661,
+  "avg_delivery_min_day": 9.121946489545168,
+  "ontime_night": 80.31216985311659,
+  "ontime_day": 66.58401612378188,
+  "night_within_10min": 28.35088436765157,
+  "day_within_10min": 66.58401612378188,
+  "night_within_15min": 80.31216985311659,
+  "day_within_15min": 96.78771046452837
+ },
+ "window_best": {
+  "store cost fixed per night": {
+   "by_city": [
+    {
+     "city": "Bengaluru",
+     "window_hours": 4,
+     "cm_8wk": 83232.0
+    },
+    {
+     "city": "Gurugram",
+     "window_hours": 4,
+     "cm_8wk": -225438.0
+    },
+    {
+     "city": "Hyderabad",
+     "window_hours": 4,
+     "cm_8wk": -213313.0
+    },
+    {
+     "city": "Mumbai",
+     "window_hours": 4,
+     "cm_8wk": -8184.0
+    }
+   ],
+   "total_if_run_only_profitable": 83231.73897323047
+  },
+  "store cost proportional to hours": {
+   "by_city": [
+    {
+     "city": "Bengaluru",
+     "window_hours": 2,
+     "cm_8wk": 172212.0
+    },
+    {
+     "city": "Gurugram",
+     "window_hours": 1,
+     "cm_8wk": -12071.0
+    },
+    {
+     "city": "Hyderabad",
+     "window_hours": 1,
+     "cm_8wk": -1364.0
+    },
+    {
+     "city": "Mumbai",
+     "window_hours": 2,
+     "cm_8wk": 111389.0
+    }
+   ],
+   "total_if_run_only_profitable": 283600.34301365534
+  }
+ },
+ "decision_scenarios_8wk_inr": {
+  "A. Status quo (free fee, 4 night hours, 4 cities)": -631513.4295999999,
+  "B. Restore 25 fee, all cities": -363702.8800490206,
+  "C. B + pause Gurugram & Hyderabad": 75047.56558227574,
+  "D. B + Bengaluru only": 83231.73897323047,
+  "E. D with a 2-hour window (00-02), store cost fixed": -85388.26232972759,
+  "F. D with a 2-hour window, store cost proportional to hours": 172211.7376702724,
+  "G. C with a 2-hour window, store cost proportional to hours": 283600.34301365534
+ },
+ "retention": {
+  "all": {
+   "0": 1.0,
+   "1": 0.3264,
+   "2": 0.3208,
+   "3": 0.3188,
+   "4": 0.3147,
+   "5": 0.3162,
+   "6": 0.3197,
+   "7": 0.3181
+  },
+  "control": {
+   "0": 1.0,
+   "1": 0.305,
+   "2": 0.3076,
+   "3": 0.2993,
+   "4": 0.3025,
+   "5": 0.3094,
+   "6": 0.3177,
+   "7": 0.335
+  },
+  "free_delivery": {
+   "0": 1.0,
+   "1": 0.3471,
+   "2": 0.3335,
+   "3": 0.3373,
+   "4": 0.3258,
+   "5": 0.3221,
+   "6": 0.3214,
+   "7": 0.3051
+  }
+ },
+ "permutation_p_night_orders": 0.0001999600079984003,
+ "cuped": {
+  "theta": 0.004178575066869819,
+  "diff": 0.0966040396104394,
+  "ci": [
+   0.06698870610359922,
+   0.12621937311727957
+  ],
+  "se_raw": 0.01511037753112376,
+  "se_cuped": 0.01510986403410213,
+  "variance_reduction_pct": 0.006796498571537413
+ },
+ "power": {
+  "sd_night_orders_per_user": 1.549893428075863,
+  "n_per_arm": 21098,
+  "mde_abs_orders": 0.042276597566459094,
+  "mde_rel_pct": 6.502799634514151,
+  "power_to_detect_observed_lift": 0.9999953199188603,
+  "mde_weekly_rel_pct": 11.324261177858041
+ },
+ "heterogeneity_margin_negative_everywhere": true,
+ "promo_night": {
+  "NIGHT15": {
+   "orders": 5317,
+   "aov": 472.33,
+   "discount": 59.82,
+   "var_margin": 37.41
+  },
+  "none": {
+   "orders": 24026,
+   "aov": 475.68,
+   "discount": 0.0,
+   "var_margin": 51.21
+  },
+  "cost_of_NIGHT15_inr_8wk": 69977.3668
+ },
+ "promo_day_cost_SAVE15_inr_8wk": 372483.5004,
+ "promo_note": "Promo is not randomised: AOV is the same with and without promo, so there is no sign it lifts basket size; incrementality of orders cannot be tested from this data.",
+ "sensitivity": {
+  "Q2_refund_by_refund_row_timestamp": {
+   "Bengaluru": 32119888.75,
+   "Mumbai": 29161024.59,
+   "Gurugram": 17013914.02,
+   "Hyderabad": 16812980.89
+  },
+  "Q2_rank_unchanged": true,
+  "Q8_repeat_any_orders_of_night_customers": 97.97056199821587,
+  "Q8_repeat_night": 85.71587867975022,
+  "Q9_refund_order_count_rate": {
+   "night": 4.624612343659476,
+   "day": 2.992041999404362
+  },
+  "Q6_cm_with_refund_absorbed": {
+   "night": -34.43791396926013,
+   "day": 86.75904371844331
+  },
+  "Q7_bootstrap_hyd_minus_gur": {
+   "mean": -1.4573491686384576,
+   "ci": [
+    -3.4408806274278367,
+    0.5851192623086634
+   ],
+   "prob_hyd_more_negative": 0.9235
+  }
+ }
+}
