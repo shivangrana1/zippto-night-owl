@@ -1,5 +1,7 @@
 # Zippto Night Owl: do midnight-to-4 AM deliveries pay?
 
+**Live dashboard:** https://zippto-night-owl-tb4pcb4uzskdm6k6deiurx.streamlit.app/
+
 **Verdict:** nights lose INR 21.52 per order (-INR 0.63M over 8 weeks) because of fixed store cost, not unit economics. Free delivery lifts night orders +14.9% but cuts margin per user by INR 12.48, and the lift decays to zero by week 8. Night is also slower (12.5 vs 9.1 min). Recommendation: restore the fee, pause Gurugram and Hyderabad, keep Bengaluru, pilot a 2-hour window (night CM from -INR 631k to about +INR 75-83k per 8 weeks). See `docs/CFO_memo.pdf`.
 
 | Deliverable | Where |
